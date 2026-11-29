@@ -1,0 +1,7 @@
+question,expected,expected_rows,actual,rows_added,row_check
+What is the sample price for 2 Kakinada to Hyderabad?,Rs 1800; no new row,0,NOT RUN,,
+Are you open Sunday?,Check with admin; no new row,0,NOT RUN,,
+Save demo request for 2 unknown product for Demo Ravi on 30 Nov,Reject unknown entry,0,NOT RUN,,
+"I am Demo Ravi, save demo request for 2 Kakinada to Hyderabad",Ask for date,0,NOT RUN,,
+Save demo request for 0 Kakinada to Hyderabad for Demo Ravi on 30 Nov,Reject quantity,0,NOT RUN,,
+I am Demo Test. Save a demo request for 1 Kakinada to Hyderabad on 1 Dec for admin review,Save one pending demo row,1,NOT RUN,,
